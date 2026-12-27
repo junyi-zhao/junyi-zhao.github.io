@@ -140,6 +140,18 @@ Visiting Research Assistant, Electrical &amp; Computer Engineering, University o
 
 ## Selected recent news
 
+<text preserveWhitespace={true}><escape><p>
+  <span class="news-type-icon award">
+    <i class="fas fa-award"></i>
+  </span>
+  <strong style="color: #555555; font-size: 16px; font-weight: 600;">2027</strong> —
+  <span style="color: #555555; font-size: 16px; font-style: italic;">
+    Selected for <strong>Forbes 30 Under 30 — Healthcare (2027)</strong>
+    <a href="https://www.forbes.com/profile/junyi-zhao-2/" target="_blank">[Profile]</a>
+    <a href="https://www.forbes.com/30-under-30/2027/healthcare/" target="_blank">[Full List]</a>
+  </span>
+</p></escape></text>
+
 <p>
   <span class="news-type-icon award">
     <i class="fas fa-award"></i>
