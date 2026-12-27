@@ -140,7 +140,7 @@ Visiting Research Assistant, Electrical &amp; Computer Engineering, University o
 
 ## Selected recent news
 
-<text preserveWhitespace={true}><escape><p>
+<p>
   <span class="news-type-icon award">
     <i class="fas fa-award"></i>
   </span>
@@ -150,7 +150,7 @@ Visiting Research Assistant, Electrical &amp; Computer Engineering, University o
     <a href="https://www.forbes.com/profile/junyi-zhao-2/" target="_blank">[Profile]</a>
     <a href="https://www.forbes.com/30-under-30/2027/healthcare/" target="_blank">[Full List]</a>
   </span>
-</p></escape></text>
+</p>
 
 <p>
   <span class="news-type-icon award">
